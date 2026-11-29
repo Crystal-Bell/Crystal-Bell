@@ -181,12 +181,7 @@ author: crystal-bell
 status: active-revision
 date: 2026-11-29
 
-1. Where We Stand Right Now (Paperback Length Audit)
-Right now, Chapters 1 through 9 are short scene drafts—roughly 250 to 500 words each, coming out to around 3,000 to 3,500 words total.
-In standard paperback layout (roughly 250–300 words per page depending on trim size and font), 3,500 words is closer to a 12-to-15-page booklet, not a paperback. A typical mass-market Jack Reacher paperback runs around 90,000 to 120,000 words (roughly 350 to 450 pages), while a tighter standalone thriller or nonfiction-style narrative often sits around 50,000 to 75,000 words (roughly 200 to 275 pages).
-Going back to flesh out each chapter with concrete sensory detail, personal memory, and honest limits—rather than chasing arbitrary word counts or page targets—is the right move. Details like the painted walls, the look on a child's face, and the sound of kids laughing while knowing those years pass fast give the book weight and truth instead of rushing past the moments that actually matter.
-One quick timeline check on the morning scene: earlier in the book we opened on a 6:23 AM Monday morning school-bus rush with a torn knee in 2013, while you also mentioned a cold August morning and a bedroom painted yellow, green, navy, and burgundy years earlier for an earlier child. Keeping the exact setting clear in each pass prevents accidental timeline drift while keeping all the real details intact.
-2. Chapter 1: 6:23 AM at the Front Door (Expanded Draft)
+  Chapter 1: 6:23 AM at the Front Door (Expanded Draft)
 6:23 AM, Monday morning. Still dark outside, cold air pressing against the door, running late before the bus route even got rolling. Driving a school bus meant getting my own kids up before dawn so they could ride the morning route with me—sluggish, half-awake, and long past thinking there was anything cool about riding the bus to and from school every day.
 His shoes were already tied, and the brand-new pants I had bought the day before already had a hole worn straight through the kneecap from crawling on the floor. Standing by the front door with the clock ticking, I stared at that torn knee and said it right out loud: "I wish I could just take the front of your pants off and put on a new one."
 My second-grader looked up at me. I looked back at him. Both of us froze and said "What?" at the exact same time. We still had to rush out the door into the dark, and the entire morning route and school day dragged while the kids' side of the idea kept building in my head.

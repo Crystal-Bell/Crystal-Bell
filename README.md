@@ -5,7 +5,7 @@
 
 # Motivation and Direction Works™ | System Index & Architecture Manifest
 
-> **System Designation:** M.A.D. Systems Evolution Established 2025™  
+> **System Designation:** M.A.D. Works Systems Evolution Established 2025™  
 > **Framework Taxonomy:** Human as Standing/Living Constraint Model | System as Adaptive Constraint Model  
 > **Acronym Definitions:** M.A.D.™ (*Materials Affect Design* | *Made of Momentum* | *Methods and Deployment*)
 

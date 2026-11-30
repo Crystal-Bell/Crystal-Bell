@@ -510,3 +510,59 @@ B. Terrain Engine (M.A.D. Core), High-Water Response & Nine-Day Blitz
 | Site & Blitz (M.A.D. Core / 9-Day Blitz) | Unknown soil/water/permits, flood vs. fault confusion, slow setup | Lat/long soil/water/utility/permit lookup, Spark-X-Float-03 & AntRaft-004, repo-anchored 9-day blitz | County permits, environmental/water law, 811 locates, real flood physics |
 | Scaling (Fleet_OS / 50-Yr Life) | Throwaway gear, siloed info, uncoordinated supply | Open specs/inventory, convoy-to-grid scaling model, 50-year repairable part design | Capital, supply chain compliance, multi-site regulatory & safety sign-offs |
 #open-source #madworks #technical-guide #field-manual #madwear #rbu #apron2 #madcore #sparkx #ninedayblitz #fleet-os #crossref-oct25-2025
+title: mad-wear-engineering-and-testing-worksheet
+author: crystal-bell
+status: technical-worksheet-v1
+date: 2026-11-29
+cross_ref: oct25-2025-origin-index
+linked_repos:
+  - crystal-bell/mad-works-archive
+  - crystal-bell/mad-wear-rbu-specs
+  - crystal-bell/mad-core-terrain-engine
+  - crystal-bell/light-bloom-sensory-cues
+  - Crystal-Bell/Master-Hub-START-HERE-
+  - Crystal-Bell/The-Conflict-as-Data-Protocol
+tags: [open-source, madworks, madwear, rbu, apron2, engineering-worksheet, testing-protocol, cpsia, originarchive, crossref-oct25-2025]
+
+Here's a detailed engineering and testing worksheet for the Apparel / M.A.D. W.E.A.R. section (M.A.D. W.E.A.R., RBU, Apron 2.0, M.A.D. Grips+, M.A.D. Suite S.E.A.T., MAT-RES-00, and MAT-TPU-02). It maps out what you're testing, how to test it on a bench or in a lab, what rules and limits apply, and how the build scales from a small workshop to full production.
+M.A.D. W.E.A.R. Engineering & Testing Worksheet (v1.0)
+Originator: Crystal Amber Charlton (Crystal Amber Connors-Charlton) | Date Stamp: October 25, 2025 (Origin Thread: August 2013; Field Trials: 1999–2025)
+1. Sub-Assemblies & Material Targets
+A. Replaceable Front Panels & Load-Seating Pockets
+ * Target Function: Swap worn front panels (knees, shins, chest/front) over a shared base garment without replacing the whole piece. Use pockets that scale by item size and lock tighter under downward load instead of peeling open at the top.
+ * Key Failure Modes to Test: Seam blowouts at knee/hem stress points, lint/debris clogging closures, and pocket droop or pull-out under weight.
+B. Apron 2.0 (RBU Line) & M.A.D. Suite S.E.A.T.
+ * Apron 2.0 Target Function: Repel ink (such as Sharpie markers) and liquid spills using stain-shedding recycled-fiber treatments rather than letting stains soak in during shift work.
+ * M.A.D. Suite S.E.A.T. Target Function: Add padded, modular lap skirting and protective base layers for seated or care users so resting items or therapy animals don't bruise or tear skin.
+C. M.A.D. Grips+ & Flexible / Resin Elements (MAT-TPU-02, MAT-RES-00)
+ * M.A.D. Grips+ Target Function: Provide a modular band or wrap worn around the palm, wrist, or forearm—not a full glove—for grip support and tool carry.
+ * Flexible TPU & Resin Targets: Test flexible TPU strips (MAT-TPU-02) for bend life and impact toughness, and cold-cured/cast resin parts (MAT-RES-00) for low-temp cure, crack resistance, and durability.
+2. Reference Materials & Hardware Options
+These commercial materials and workwear bases show how ripstop textiles, flexible TPU filaments, and cold-weather resins behave in real use.
+Ripstop Workwear Bases
+These 65% polyester / 35% cotton ripstop pants feature double-reinforced knees and seat, bartacking at stress points, and a dirt- and water-resistant finish, with reviews on 511tactical.com noting strong stain repelling and multi-year wash durability.
+Built from Flex 180 stretch ripstop with triple-needle stitched main seams, articulated knees, and a crotch gusset, these pants pair tear resistance with easy bend mobility for job-site work.
+Made with stretch ripstop and a relaxed fit, this work pant handles daily trade wear and washes cleanly at 40°C.
+Flexible TPU Filaments (MAT-TPU-02 Bench Reference)
+This varioShore TPU lets you tune part density and softness by changing print temperature and flow rate, with colorfabb.com reviewers calling it tough, flexible, and easy to print on stock setups.
+Rated at 85A Shore hardness with ISO 10993 biocompatibility and 5x high-speed printing capability, this filament suits wearable bands and flexible straps that need quick iteration.
+Formulated for 95A Shore strength and 84% higher impact resistance than ABS, this filament prints on standard desktop extruders while holding up to heavy wear.
+With 85A Shore hardness and 660% elongation, this filament flexes repeatedly under load and resists abrasion and common chemicals.
+Cold-Weather & Casting Resins (MAT-RES-00 Bench Reference)
+This 2:1 low-viscosity epoxy cures down to 35°F in 100% humidity with no VOCs and zero shrinkage, and a mec.ca review highlights its wide curing temperature range in damp conditions.
+Formulated in a 1:1 mix ratio with anti-foaming agents and heat resistance up to 75°C, this clear resin takes 24–48 hours to cure in winter when warmed before pouring.
+This 1:1 clear epoxy kit works for casting, coating, and woodworking, though cold weather slows cure times and requires warming the parts and work surface first.
+3. Bench & Lab Test Matrix
+Run each test in order so bad geometries or weak seams get caught before you invest time or money in larger batches.
+| Test ID | Target Module | Test Setup & Method | Pass / Fail Check |
+|---|---|---|---|
+| TST-01: Downward-Load Lock | Replaceable front panel & pocket anchor | Hang graded weights from the panel/pocket while tugging outward and downward; repeat across 200+ cycles. | Panel stays locked under downward load without peeling or seam pull-out. |
+| TST-02: Grit & Debris Clog | Closures & ASM-LCH-01 vs. simple locks | Dust seams/tracks with dry sand, dirt, and lint, then open and close 50 times without rinsing first. | Smooth engagement and release without jamming or losing hold. |
+| TST-03: Stain & Ink Shedding | Apron 2.0 (RBU) & work panels | Apply Sharpie ink, coffee, or oil to swatches, let dry per schedule, then wash and inspect residual stain. | Stains lift or shed cleanly without soaking through to skin or underlayers. |
+| TST-04: Flex & Cold Cure | M.A.D. Grips+, MAT-TPU-02, MAT-RES-00 | Cure resin in cold vs. warm conditions; bend TPU/resin samples repeatedly and check for cracks or delamination. | Full cure without tackiness or brittleness; no cracking at flex points. |
+| TST-05: 7–10 Day Field Gate | Complete prototype assembly | Wear/use the prototype across 7–10 consecutive days in real tasks and log every snag, rub spot, or fit issue. | No sharp edges, pinch points, or structural failures; all snags logged before scaling. |
+4. Red Tape, Safety Rules & Resource Scaling
+ * Children's Apparel Rules (CPSIA): Items aimed at kids age 12 and under must meet CPSIA rules, including lead limits (16 CFR 1303 / CPSIA), phthalate limits for child care articles under age 3 (16 CFR 1307), small-parts rules (16 CFR 1501), drawstring limits on children's outerwear (16 CFR 1120), flammability standards, permanent tracking labels, and third-party CPSC-accepted lab testing plus a Children's Product Certificate (CPC) before sale.
+ * Workwear & PPE Limits: Abrasion and cut test methods (such as ASTM D3884, ASTM D3389, ASTM F1790 / F2992, or NFPA standards) measure specific lab conditions—don't call a prototype certified PPE unless a lab certifies it to the right standard.
+ * Lean vs. Full-Resource Scaling: Start with low-cost sewing mockups, single-part 3D prints, and the 7–10 day review gate in a small space. Move to pattern grading, industrial stitching, and third-party lab testing only after bench tests pass and budget supports compliance.
+#open-source #madworks #madwear #rbu #apron2 #engineering-worksheet #testing-protocol #crossref-oct25-2025
